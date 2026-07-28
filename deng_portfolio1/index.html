@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="DENG SHUNZHONGのポートフォリオサイトです。WebデザインとITプログラミングの学習成果をまとめました。" name="description" />
+    <title>DENG SHUNZHONG Portfolio</title>
+    <link href="css/style.css" rel="stylesheet" />
+</head>
+
+<body>
+    <div id="top"></div>
+    <header class="site-header">
+        <h1 class="logo"><a href="#top">DENG<br /><span>PORTFOLIO</span></a></h1>
+        <button aria-controls="global-nav" aria-expanded="false" aria-label="menu" class="menu-btn"
+            type="button"><span></span><span></span><span></span></button>
+        <nav class="gnav" id="global-nav">
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#works">Works</a></li>
+                <li><a href="#service">Service</a></li>
+                <li><a href="#news">News</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">WEB DESIGN &amp; PROGRAMMING</p>
+                <h2>Design<br />with effort.</h2>
+                <p>見やすく、使いやすく、印象に残るWebサイトを制作します。<br />HTML/CSS・JavaScript・Pythonを学びながら、デザインと実装の両方に挑戦しています。</p>
+                <a class="btn" href="#works">View works</a>
+            </div>
+            <div class="hero-img">
+                <picture>
+                    <source media="(max-width: 620px)" srcset="images/main_sp.jpg" /><img alt="ポートフォリオのメインビジュアル"
+                        loading="eager" src="images/main.jpg" />
+                </picture>
+            </div>
+            <p class="vertical-text">creative portfolio</p>
+        </section>
+        <section class="section about" id="about">
+            <div class="section-title">
+                <span>01</span>
+                <h2>About</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <h3>丁寧に学び、伝わるデザインをつくります。</h3>
+                    <p>中国・大連出身。現在は横浜でWebデザインとITプログラミングを学んでいます。見た目のきれいさだけでなく、見る人が迷わず使えるページ作りを大切にしています。</p>
+                    <p>授業課題や自主制作を通して、HTML/CSS、JavaScript、Python、Illustratorなどのスキルを伸ばしています。将来はWeb制作やIT分野で役立つ人材になりたいです。
+                    </p>
+                </div>
+                <div class="about-photo"><img alt="DENG SHUNZHONGのプロフィール写真" src="images/about.jpg" /></div>
+            </div>
+        </section>
+        <section class="section works" id="works">
+            <div class="section-title">
+                <span>02</span>
+                <h2>Works</h2>
+            </div>
+            <p class="lead">制作実績の一部をご紹介します。</p>
+            <div class="work-grid">
+                <a class="work-card" href="work-yokohama.html">
+                    <img alt="横浜観光地サイト" src="images/yokohama_thumb.jpg" />
+                    <div>
+                        <p class="work-tech">HTML / CSS / Responsive</p>
+                        <h3>横浜観光地サイト</h3>
+                        <p>横浜の観光地を写真とカードで分かりやすく紹介するWebサイト。</p>
+                    </div>
+                </a>
+                <a class="work-card" href="work-fukuwarai.html">
+                    <img alt="福笑いミニゲーム" src="images/fukuwarai_thumb.jpg" />
+                    <div>
+                        <p class="work-tech">HTML / CSS / JavaScript</p>
+                        <h3>福笑いミニゲーム</h3>
+                        <p>日本の伝統遊びをテーマにした、楽しく学べるミニゲームUI。</p>
+                    </div>
+                </a>
+                <a class="work-card" href="work-cafe.html">
+                    <img alt="カフェサイト制作" src="images/cafe_thumb.jpg" />
+                    <div>
+                        <p class="work-tech">Web Design / Coding</p>
+                        <h3>カフェサイト制作</h3>
+                        <p>コーヒーとスイーツの魅力を伝える、温かい雰囲気のカフェサイト。</p>
+                    </div>
+                </a>
+                <a class="work-card" href="work-banner.html">
+                    <img alt="オープンキャンパスバナー" src="images/banner_thumb.jpg" />
+                    <div>
+                        <p class="work-tech">Illustrator / Banner Design</p>
+                        <h3>オープンキャンパスバナー</h3>
+                        <p>専門学校のイベントを明るく伝えるプロモーションバナー。</p>
+                    </div>
+                </a>
+                <a class="work-card" href="work-profilework.html">
+                    <img alt="プロフィールページ" src="images/profilework_thumb.jpg" />
+                    <div>
+                        <p class="work-tech">Design / Coding</p>
+                        <h3>プロフィールページ</h3>
+                        <p>自己紹介・スキル・制作姿勢を整理したプロフィールページ。</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+        <section class="section service" id="service">
+            <div class="section-title">
+                <span>03</span>
+                <h2>Service / Skill</h2>
+            </div>
+            <div class="service-grid">
+                <article><span>HTML</span>
+                    <h3>Web Coding</h3>
+                    <p>構造が分かりやすいHTMLと、スマートフォンでも見やすいCSSを意識して制作します。</p>
+                </article>
+                <article><span>GAME</span>
+                    <h3>ゲーム制作</h3>
+                    <p>JavaScriptやPythonを使い、操作して楽しめるミニゲームの企画・画面設計・プログラミングに取り組んでいます。</p>
+                </article>
+                <article><span>PY</span>
+                    <h3>Python</h3>
+                    <p>基礎文法、条件分岐、繰り返し、関数、tkinterを使った簡単なアプリ制作に取り組んでいます。</p>
+                </article>
+                <article><span>AI</span>
+                    <h3>Design Tools</h3>
+                    <p>IllustratorやPhotoshopを使い、バナー・アイコン・Web素材の制作に挑戦しています。</p>
+                </article>
+            </div>
+        </section>
+        <section class="section news" id="news">
+            <div class="section-title">
+                <span>04</span>
+                <h2>News</h2>
+            </div>
+            <dl class="news-list">
+                <dt>2026/07/08</dt>
+                <dd>ポートフォリオサイトをTemplate Party風にリニューアルしました。</dd>
+                <dt>2026/07/01</dt>
+                <dd>横浜観光地サイト・福笑いミニゲームなどの作品を追加しました。</dd>
+                <dt>2026/06/20</dt>
+                <dd>HTML/CSS・JavaScript・Pythonの学習内容を整理しました。</dd>
+            </dl>
+        </section>
+        <section class="section contact" id="contact">
+            <div class="contact-box">
+                <p class="eyebrow">CONTACT</p>
+                <h2>制作物についてのご連絡は<br />下記からお願いいたします。</h2>
+                <a class="btn" href="mailto:your-email@example.com">Contact me</a>
+                <div class="sns"><a href="https://github.com/" rel="noopener" target="_blank">GitHub</a><a
+                        href="https://www.instagram.com/" rel="noopener" target="_blank">Instagram</a></div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <h2 class="logo">DENG<br /><span>PORTFOLIO</span></h2>
+        <nav><a href="#about">About</a><a href="#works">Works</a><a href="#service">Service</a><a
+                href="#contact">Contact</a></nav>
+        <p>Copyright© DENG SHUNZHONG All Rights Reserved.</p>
+        <p class="credit">Design reference: <a href="https://template-party.com/" rel="noopener"
+                target="_blank">Template Party</a></p>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
